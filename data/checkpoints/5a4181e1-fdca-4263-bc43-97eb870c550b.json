@@ -1,0 +1,11 @@
+{
+  "id": "5a4181e1-fdca-4263-bc43-97eb870c550b",
+  "name": "product_dim_load",
+  "source": "in-memory-products",
+  "target": "product_dim",
+  "status": "running",
+  "start_time": "2026-06-19T17:42:27.609514",
+  "records_extracted": 50,
+  "records_loaded": 0,
+  "records_rejected": 0
+}

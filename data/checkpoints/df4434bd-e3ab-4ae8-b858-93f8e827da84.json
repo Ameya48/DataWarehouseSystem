@@ -1,0 +1,11 @@
+{
+  "id": "df4434bd-e3ab-4ae8-b858-93f8e827da84",
+  "name": "sales_fact_load",
+  "source": "in-memory-sales",
+  "target": "sales_fact",
+  "status": "running",
+  "start_time": "2026-06-19T17:42:26.480997",
+  "records_extracted": 1000,
+  "records_loaded": 0,
+  "records_rejected": 0
+}

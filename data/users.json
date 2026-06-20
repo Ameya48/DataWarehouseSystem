@@ -1,0 +1,62 @@
+[
+  {
+    "user_id": "dc381df2-9dfd-4c8c-b967-6e796c0dbd84",
+    "username": "admin_alice",
+    "password_hash": "b49445bbba53a7a3c95281cae8046ecfc8c90dc0fceb7de783e5bd4726fc6dbf",
+    "roles": [
+      "admin"
+    ],
+    "session_token": null,
+    "last_active": null
+  },
+  {
+    "user_id": "4252e119-3917-49ad-a741-39dd9da110e4",
+    "username": "analyst_bob",
+    "password_hash": "8346efcfdd1ef1cc6516e77b8df2c1e1ce871f5e7b214a43162ffa3de8316fc2",
+    "roles": [
+      "analyst"
+    ],
+    "session_token": null,
+    "last_active": null
+  },
+  {
+    "user_id": "679827ee-e64c-4881-a0d4-5b833c1b3fec",
+    "username": "engineer_carol",
+    "password_hash": "97fe99313cf668082af5f9eb3ecb59036e8bf8d246eedcfa281b7d6b16e1a8c8",
+    "roles": [
+      "engineer"
+    ],
+    "session_token": null,
+    "last_active": null
+  },
+  {
+    "user_id": "b2b00d41-497a-459c-8bb7-e38490a3e775",
+    "username": "admin_user",
+    "password_hash": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+    "roles": [
+      "admin"
+    ],
+    "session_token": null,
+    "last_active": null
+  },
+  {
+    "user_id": "f26b078c-0593-4fee-add8-6d0b0a454f54",
+    "username": "alice_analyst",
+    "password_hash": "3d5e9ac865d0e0ec9a56fa0f8739772b001269721c5776eb4dfe25c1eab1919f",
+    "roles": [
+      "analyst"
+    ],
+    "session_token": null,
+    "last_active": null
+  },
+  {
+    "user_id": "41cf3876-f48a-425e-8272-161ad6d7886c",
+    "username": "bob_engineer",
+    "password_hash": "fc6e5ceb0061b7059f2d38619c03c7b2f4f1ca6e0d29be5b2c0ea7f7d903c197",
+    "roles": [
+      "engineer"
+    ],
+    "session_token": null,
+    "last_active": null
+  }
+]

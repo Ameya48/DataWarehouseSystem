@@ -1,0 +1,61 @@
+[2026-06-19T17:42:26.414105] USER=admin_alice ACTION=authenticate RESOURCE=session DECISION=granted
+[2026-06-19T17:42:26.414242] USER=analyst_bob ACTION=authenticate RESOURCE=session DECISION=granted
+[2026-06-19T17:42:26.414331] USER=analyst_bob ACTION=SELECT RESOURCE=sales_fact DECISION=granted
+[2026-06-19T17:42:26.414366] USER=analyst_bob ACTION=DROP RESOURCE=sales_fact DECISION=denied
+[2026-06-19T17:42:26.414432] USER=admin_alice ACTION=ADMIN RESOURCE=* DECISION=granted
+2026-06-19T17:56:33.909789 | admin_user | LOGIN | * | GRANTED
+2026-06-19T17:56:33.909964 | alice_analyst | LOGIN | * | GRANTED
+2026-06-19T17:56:33.910027 | bob_engineer | LOGIN | * | GRANTED
+2026-06-19T17:56:33.910076 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-19T17:56:33.910106 | alice_analyst | DROP | sales_fact | DENIED
+2026-06-19T17:56:34.090766 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-19T17:56:34.152064 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-19T17:56:34.172323 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-19T17:56:34.189770 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:24:59.401678 | admin_user | LOGIN | * | GRANTED
+2026-06-20T10:24:59.401896 | alice_analyst | LOGIN | * | GRANTED
+2026-06-20T10:24:59.401976 | bob_engineer | LOGIN | * | GRANTED
+2026-06-20T10:24:59.402050 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:24:59.402102 | alice_analyst | DROP | sales_fact | DENIED
+2026-06-20T10:24:59.599096 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:24:59.685255 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:24:59.704100 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:24:59.720907 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:25:43.110353 | admin_user | LOGIN | * | GRANTED
+2026-06-20T10:25:43.110574 | alice_analyst | LOGIN | * | GRANTED
+2026-06-20T10:25:43.110640 | bob_engineer | LOGIN | * | GRANTED
+2026-06-20T10:25:43.110691 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:25:43.110721 | alice_analyst | DROP | sales_fact | DENIED
+2026-06-20T10:25:43.281102 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:25:43.341594 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:25:43.361278 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:25:43.376267 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:27:13.725351 | admin_user | LOGIN | * | GRANTED
+2026-06-20T10:27:13.725560 | alice_analyst | LOGIN | * | GRANTED
+2026-06-20T10:27:13.725627 | bob_engineer | LOGIN | * | GRANTED
+2026-06-20T10:27:13.725677 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:27:13.725706 | alice_analyst | DROP | sales_fact | DENIED
+2026-06-20T10:27:13.896969 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:27:13.958445 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:27:13.987017 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:27:14.004791 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:27:42.508236 | alice_analyst | LOGIN | * | GRANTED
+2026-06-20T10:27:42.549134 | alice_analyst | SELECT | * | GRANTED
+2026-06-20T10:28:11.851478 | admin_user | LOGIN | * | GRANTED
+2026-06-20T10:28:11.851668 | alice_analyst | LOGIN | * | GRANTED
+2026-06-20T10:28:11.851721 | bob_engineer | LOGIN | * | GRANTED
+2026-06-20T10:28:11.851768 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:28:11.851796 | alice_analyst | DROP | sales_fact | DENIED
+2026-06-20T10:28:12.003447 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:28:12.032828 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:28:12.051214 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:28:12.066079 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:28:42.697902 | admin_user | LOGIN | * | GRANTED
+2026-06-20T10:28:42.698100 | alice_analyst | LOGIN | * | GRANTED
+2026-06-20T10:28:42.698151 | bob_engineer | LOGIN | * | GRANTED
+2026-06-20T10:28:42.698194 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:28:42.698224 | alice_analyst | DROP | sales_fact | DENIED
+2026-06-20T10:28:42.823201 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:28:42.852211 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:28:42.871150 | alice_analyst | SELECT | sales_fact | GRANTED
+2026-06-20T10:28:42.886122 | alice_analyst | SELECT | sales_fact | GRANTED

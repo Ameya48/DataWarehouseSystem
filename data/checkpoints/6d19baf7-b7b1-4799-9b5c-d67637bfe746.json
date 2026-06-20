@@ -1,0 +1,11 @@
+{
+  "id": "6d19baf7-b7b1-4799-9b5c-d67637bfe746",
+  "name": "customer_dim_load",
+  "source": "in-memory-customers",
+  "target": "customer_dim",
+  "status": "running",
+  "start_time": "2026-06-19T17:42:27.624673",
+  "records_extracted": 200,
+  "records_loaded": 0,
+  "records_rejected": 0
+}
